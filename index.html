@@ -17,6 +17,54 @@
     <canvas id="matrix-canvas"></canvas>
     <div class="grid-overlay"></div>
 
+    <!-- HEADER SYSTEM BAR -->
+    <header class="system-bar">
+        <div class="sys-logo">NEXUS_OS [v1.0.4]</div>
+        <nav class="sys-nav">
+            <button id="arcade-trigger" class="header-btn">
+                <span class="btn-icon">⚡</span> LAUNCH_ARCADE
+            </button>
+        </nav>
+        <div class="sys-time" id="digital-clock">00:00:00</div>
+    </header>
+
+    <!-- ARCADE MODAL -->
+    <div id="arcade-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button id="close-modal">X</button>
+            
+            <!-- MENU SCREEN -->
+            <div id="game-menu" class="game-ui">
+                <h2 class="arcade-title">SELECT_PROTOCOL</h2>
+                <div class="game-list">
+                    <div class="game-option active" data-game="snake">
+                        <h3>> NEURO_SNAKE</h3>
+                        <p>Recolección de datos de alta velocidad.</p>
+                    </div>
+                    <div class="game-option locked" data-game="tetris">
+                        <h3>> QUANTUM_TETRIS</h3>
+                        <p>[LOCKED] - SECTOR CORRUPTO</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GAME SCREEN -->
+            <div id="game-container" class="game-ui hidden">
+                <div class="hud">
+                    <span>SCORE: <span id="score-val">0</span>_BYTES</span>
+                    <span id="high-score">HI: 0</span>
+                </div>
+                <canvas id="game-canvas" width="400" height="400"></canvas>
+                <div id="game-over-screen" class="hidden">
+                    <h3>SYSTEM FAILURE</h3>
+                    <p>CONNECTION LOST</p>
+                    <button id="restart-btn">REBOOT_SYSTEM</button>
+                </div>
+                <button id="back-menu-btn"><< RETURN_ROOT</button>
+            </div>
+        </div>
+    </div>
+
     <section class="hero">
         <div class="glitch-wrapper">
             <h1 class="glitch" data-text="HELLO WORLD">HELLO WORLD</h1>
