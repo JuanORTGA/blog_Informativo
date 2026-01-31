@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS | Future of Coding</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;500;700&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="cursor"></div>
+    <div class="cursor-dot"></div>
+
+    <canvas id="matrix-canvas"></canvas>
+    <div class="grid-overlay"></div>
+
+    <section class="hero">
+        <div class="glitch-wrapper">
+            <h1 class="glitch" data-text="HELLO WORLD">HELLO WORLD</h1>
+        </div>
+        <p class="subtitle">> INICIANDO PROTOCOLO DE APRENDIZAJE_</p>
+        
+        <div class="shape circle-outline rotating" data-speed="0.8" style="top: 15%; right: 15%;"></div>
+        <div class="shape code-snippet" data-speed="0.2" style="top: 70%; left: 10%;">
+            function init() {<br>&nbsp;&nbsp;return future;<br>}
+        </div>
+
+        <div class="scroll-indicator"></div>
+    </section>
+
+    <section class="core-section">
+        <div class="shape triangle-outline rotating" data-speed="0.5"></div>
+        
+        <div class="glass-panel parallax-card" data-speed="0.1">
+            <h2 style="color: var(--neon-cyan); margin-bottom: 1rem;">EL NÚCLEO</h2>
+            <div id="typewriter-text" class="typewriter">
+                Cargando datos del sistema...
+            </div>
+        </div>
+    </section>
+
+    <section class="future-section">
+        <h2 style="text-align: center; margin-bottom: 4rem; color: white;">LENGUAJES DEL FUTURO</h2>
+        
+        <div class="cards-container">
+            <div class="tech-card js-tilt">
+                <div class="card-overlay"></div>
+                <div class="card-icon">01</div>
+                <h3 class="card-title">IA & Machine Learning</h3>
+                <p class="card-desc">Redes neuronales y algoritmos generativos. Python y TensorFlow definen la nueva inteligencia sintética.</p>
+            </div>
+
+            <div class="tech-card js-tilt">
+                <div class="card-overlay"></div>
+                <div class="card-icon">02</div>
+                <h3 class="card-title">Computación Cuántica</h3>
+                <p class="card-desc">Qubits superando la barrera binaria. Q# y Silq reescribiendo las leyes de la criptografía.</p>
+            </div>
+
+            <div class="tech-card js-tilt">
+                <div class="card-overlay"></div>
+                <div class="card-icon">03</div>
+                <h3 class="card-title">Web3 & Blockchain</h3>
+                <p class="card-desc">Descentralización total. Solidity y Rust construyendo el metaverso inmutable.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-terminal">
+        <div>
+            <span class="status-light"></span>
+            <span>STATUS: ONLINE | SYSTEM ID: 0X92A</span>
+        </div>
+        <div>
+            System Creado por Juan Ortega
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
